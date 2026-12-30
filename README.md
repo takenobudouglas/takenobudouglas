@@ -34,9 +34,9 @@ Projeto de estudo com formulário de contato em HTML e CSS, acompanhado de uma p
 
 ## Formação
 
-- **MBA em Engenharia de Software** — Faculdade Metropolitana (dezembro de 2025 a dezembro de 2026)
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Faculdade Metropolitana (2022–2025)
-- **Programação de Computadores** — Dev Club (2022–2025)
+- **MBA em Engenharia de Software** — Faculdade Metropolitana (Concluído 2026)
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — Faculdade Metropolitana (Concluído 2025)
+
 
 ## Vamos conversar?
 
