@@ -7,7 +7,7 @@
 Osasco, São Paulo, Brasil
 
 [LinkedIn](https://www.linkedin.com/in/douglas-takenobu/) ·
-[E-mail](mailto:douglastakenobu@hotmail.com)
+
 
 </div>
 
@@ -43,4 +43,4 @@ Projeto de estudo com formulário de contato em HTML e CSS, acompanhado de uma p
 Estou aberto a trocar experiências sobre suporte, qualidade de software e automação de testes.
 
 - [LinkedIn](https://www.linkedin.com/in/douglas-takenobu/)
-- [E-mail](mailto:douglastakenobu@hotmail.com)
+
